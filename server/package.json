@@ -1,0 +1,23 @@
+{
+  "name": "chat-tempo-real-server",
+  "version": "1.0.0",
+  "description": "Servidor de chat em tempo real com Socket.io, salas privadas e suporte opcional a adapter Redis para escalar horizontalmente.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "optionalDependencies": {
+    "@socket.io/redis-adapter": "^8.3.0",
+    "redis": "^4.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
